@@ -1,5 +1,5 @@
-const SUPABASE_URL = "YOUR_SUPABASE_PROJECT_URL";
-const SUPABASE_PUBLIC_KEY = "YOUR_SUPABASE_PUBLISHABLE_OR_ANON_KEY";
+const SUPABASE_URL = "https://ahpasbhkkkqvtkycmnrp.supabase.co";
+const SUPABASE_PUBLIC_KEY = "sb_publishable_3d-qZwAfXrFXB7eEf3cWxA_AXuwsTff";
 
 const form = document.querySelector("#score-form");
 const scoreInput = document.querySelector("#crs-score");
@@ -155,7 +155,6 @@ async function loadDistribution() {
     method: "POST",
     headers: {
       apikey: SUPABASE_PUBLIC_KEY,
-      Authorization: `Bearer ${SUPABASE_PUBLIC_KEY}`,
       "Content-Type": "application/json"
     },
     body: "{}"
@@ -173,7 +172,6 @@ async function submitScore(score) {
     method: "POST",
     headers: {
       apikey: SUPABASE_PUBLIC_KEY,
-      Authorization: `Bearer ${SUPABASE_PUBLIC_KEY}`,
       "Content-Type": "application/json",
       Prefer: "return=minimal"
     },
